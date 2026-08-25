@@ -1,0 +1,12 @@
+Discover Shanghai — Curated Edition validation
+Image positions: 35
+Unique image files: 35
+Missing local images: 0
+Duplicate image references: 0
+External image dependencies: 0
+Duplicate HTML IDs: 0
+Broken internal anchors: 0
+CSS top-level parse errors: 0
+JavaScript syntax check: PASS
+Interactive map pins: 9
+Innovation network nodes: 5
